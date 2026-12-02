@@ -17,12 +17,14 @@ ai21,jamba-mini-1.6,0.2,0.4,0,0,0,256000,256000,text,2026-06-15,litellm,true
 ai21,jamba-mini-1.7,0.2,0.4,0,0,0,256000,256000,text,2026-06-15,litellm,true
 aiand,aiand/deepseek-ai/deepseek-v4-flash,0.15,0.25,0.08,0,0,1048576,384000,text,2026-10-29,litellm,true
 aiand,aiand/deepseek-ai/deepseek-v4-pro,1,2.5,0.25,0,0,1048576,384000,text,2026-10-29,litellm,true
+aiand,aiand/deepseek-ai/deepseek-v4-pro-0813,1,2.5,0.25,0,0,1048576,384000,text,2026-12-01,litellm,true
 aiand,aiand/deepseek-ai/deepseek-v4.1-flash,0.3,0.6,0.02,0,0,1048576,384000,text,2026-10-29,litellm,true
 aiand,aiand/deepseek-ai/deepseek-v4.1-flash-1017,0.3,0.6,0.02,0,0,1048576,384000,text,2026-10-31,litellm,true
 aiand,aiand/google/gemma-4-31b-it,0.2,0.5,0.05,0,0,262144,32768,text,2026-10-29,litellm,true
 aiand,aiand/meta/muse-spark-open,1.25,4.25,0.15,0,0,1048576,943718,text,2026-10-31,litellm,true
 aiand,aiand/moonshotai/kimi-k2.7-code,0.75,3.5,0.2,0,0,262144,262144,text,2026-10-29,litellm,true
 aiand,aiand/moonshotai/kimi-k3,3,12.5,0.5,0,0,1048576,131072,text,2026-10-29,litellm,true
+aiand,aiand/moonshotai/kimi-k3.1-pro,2,10,0.2,0,0,1048576,131072,text,2026-12-01,litellm,true
 aiand,aiand/motif-technologies/motif-3,0.5,2,0.2,0,0,262144,262144,text,2026-10-29,litellm,true
 aiand,aiand/openai/gpt-oss-120b,0.15,0.6,0.08,0,0,131072,32768,text,2026-10-29,litellm,true
 aiand,aiand/qwen/qwen3.6-27b,0.32,3.2,0.2,0,0,262144,65536,text,2026-10-29,litellm,true
@@ -155,6 +157,7 @@ anyscale,anyscale/meta-llama/Meta-Llama-3-8B-Instruct,0.15,0.15,0,0,0,8192,8192,
 anyscale,anyscale/mistralai/Mistral-7B-Instruct-v0.1,0.15,0.15,0,0,0,16384,16384,text,2026-06-15,litellm,true
 anyscale,anyscale/mistralai/Mixtral-8x22B-Instruct-v0.1,0.9,0.9,0,0,0,65536,65536,text,2026-06-15,litellm,true
 anyscale,anyscale/mistralai/Mixtral-8x7B-Instruct-v0.1,0.15,0.15,0,0,0,16384,16384,text,2026-06-15,litellm,true
+azure,azure_ai/apac/Microsoft-Decision-1.1,0.05,0,0,0,0,32768,0,text,2026-12-01,litellm,true
 azure,azure_ai/claude-fable-5,10,50,1,12.5,0,1000000,128000,text,2026-06-15,litellm,true
 azure,azure_ai/claude-fable-5-1,10,50,0.25,12.5,0,1000000,128000,text,2026-09-02,litellm,true
 azure,azure_ai/claude-fable-5-2,8,40,0.2,10,0,1000000,128000,text,2026-11-10,litellm,true
@@ -204,6 +207,7 @@ azure,azure_ai/deepseek-v4-pro,1.74,3.48,0.145,0,0,1000000,384000,text,2026-09-0
 azure,azure_ai/deepseek-v4.1-flash,0.3,1.2,0.006,0,0,1000000,384000,text,2026-09-30,litellm,true
 azure,azure_ai/deepseek-v4.1-flash-1017,0.3,1.2,0.006,0,0,1000000,128000,text,2026-11-13,litellm,true
 azure,azure_ai/embed-v-4-0,0.12,0,0,0,0,128000,0,embedding,2026-06-15,litellm,true
+azure,azure_ai/eu/Microsoft-Decision-1.1,0.05,0,0,0,0,32768,0,text,2026-12-01,litellm,true
 azure,azure_ai/FW-DeepSeek-V3.2,0.62,1.85,0.31,0,0,163840,163840,text,2026-08-16,litellm,true
 azure,azure_ai/FW-DeepSeek-V4-Flash,0.15,0.31,0.03,0,0,1000000,384000,text,2026-09-25,litellm,true
 azure,azure_ai/FW-DeepSeek-V4-Pro,1.925,3.828,0.165,0,0,1000000,384000,text,2026-08-16,litellm,true
@@ -248,8 +252,12 @@ azure,azure_ai/gpt-6-luna,0.1,0.5,0.01,0.125,0,922000,128000,text,2026-09-24,lit
 azure,azure_ai/gpt-6-sol,2,10,0.2,2.5,0,922000,128000,text,2026-09-24,litellm,true
 azure,azure_ai/gpt-6.1-sol,2,10,0.1,2.5,0,922000,128000,text,2026-09-30,litellm,true
 azure,azure_ai/gpt-6.1-terra,1,5,0.05,1.25,0,922000,128000,text,2026-10-29,litellm,true
+azure,azure_ai/gpt-6.2-astra,8,40,0.4,10,0,922000,128000,text,2026-12-01,litellm,true
+azure,azure_ai/gpt-6.2-sol,2,10,0.1,2.5,0,922000,128000,text,2026-12-01,litellm,true
 azure,azure_ai/gpt-chat-latest,5,30,0.5,0,0,128000,128000,text,2026-10-25,litellm,true
 azure,azure_ai/gpt-image-2,5,0,1.25,0,0,0,0,image,2026-09-22,litellm,true
+azure,azure_ai/gpt-image-2.5-flare,5,0,1.25,0,0,0,0,image,2026-12-01,litellm,true
+azure,azure_ai/gpt-image-2.5-sunburst,5,0,1.25,0,0,0,0,image,2026-12-01,litellm,true
 azure,azure_ai/gpt-oss-120b,0.15,0.6,0,0,0,131072,131072,text,2026-06-15,litellm,true
 azure,azure_ai/grok-3,3,15,0,0,0,0,0,text,2026-09-26,litellm,true
 azure,azure_ai/grok-3-mini,0.25,1.27,0,0,0,0,0,text,2026-09-26,litellm,true
@@ -277,6 +285,7 @@ azure,azure_ai/Llama-3.3-70B-Instruct,0.71,0.71,0,0,0,128000,8192,text,2026-09-3
 azure,azure_ai/Llama-4-Maverick-17B-128E-Instruct-FP8,0.25,1,0,0,0,1000000,1000000,text,2026-09-30,litellm,true
 azure,azure_ai/Llama-4-Scout-17B-16E-Instruct,0.2,0.78,0,0,0,10000000,16384,text,2026-06-15,litellm,true
 azure,azure_ai/MAI-Code-1.1-Flash,0.2,1.2,0.02,0,0,256000,64000,text,2026-10-21,litellm,true
+azure,azure_ai/MAI-Code-2-Flash,0.05,0.25,0.005,0,0,0,0,text,2026-12-01,litellm,true
 azure,azure_ai/MAI-Cyber-1-Flash,0.6,3.5,0.06,0,0,256000,64000,text,2026-09-30,litellm,true
 azure,azure_ai/MAI-DS-R1,1.35,5.4,0,0,0,128000,8192,text,2026-06-15,litellm,true
 azure,azure_ai/MAI-Image-2.5,5,0,0,0,0,32000,0,image,2026-10-04,litellm,true
@@ -284,6 +293,8 @@ azure,azure_ai/MAI-Image-2.5-Flash,1.75,0,0,0,0,32000,0,image,2026-10-04,litellm
 azure,azure_ai/MAI-Image-2.5-Pro,5,0,0,0,0,32000,0,image,2026-10-04,litellm,true
 azure,azure_ai/MAI-Image-2.6,5,0,0,0,0,32000,0,image,2026-10-04,litellm,true
 azure,azure_ai/MAI-Image-2.6-Flash,1.75,0,0,0,0,32000,0,image,2026-10-04,litellm,true
+azure,azure_ai/MAI-Image-2.7,5,0,0,0,0,0,0,image,2026-12-01,litellm,true
+azure,azure_ai/MAI-Image-2.7-Flash,1.75,0,0,0,0,0,0,image,2026-12-01,litellm,true
 azure,azure_ai/MAI-Image-2e,5,0,0,0,0,0,0,image,2026-06-21,litellm,true
 azure,azure_ai/MAI-Thinking-1,2,8,0.2,0,0,256000,64000,text,2026-09-06,litellm,true
 azure,azure_ai/Meta-Llama-3-70B-Instruct,1.1,0.37,0,0,0,8192,2048,text,2026-06-15,litellm,true
@@ -296,7 +307,7 @@ azure,azure_ai/ministral-3b,0.04,0.04,0,0,0,128000,4096,text,2026-06-15,litellm,
 azure,azure_ai/mistral-large,4,12,0,0,0,32000,8191,text,2026-06-15,litellm,true
 azure,azure_ai/mistral-large-2407,2,6,0,0,0,128000,4096,text,2026-06-15,litellm,true
 azure,azure_ai/mistral-large-3,0.5,1.5,0,0,0,256000,8191,text,2026-06-15,litellm,true
-azure,azure_ai/mistral-large-4-latest,0.7,2.1,0,0,0,1048576,1048576,text,2026-11-11,litellm,true
+azure,azure_ai/mistral-large-4-latest,0.7,2.1,0.07,0,0,1048576,1048576,text,2026-12-01,litellm,true
 azure,azure_ai/mistral-large-latest,2,6,0,0,0,128000,4096,text,2026-06-15,litellm,true
 azure,azure_ai/mistral-medium-2505,0.4,2,0,0,0,131072,8191,text,2026-06-15,litellm,true
 azure,azure_ai/mistral-medium-3-5,1.5,7.5,0,0,0,128000,128000,text,2026-09-25,litellm,true
@@ -320,6 +331,7 @@ azure,azure_ai/Phi-4-mini-instruct,0.075,0.3,0,0,0,131072,4096,text,2026-06-15,l
 azure,azure_ai/Phi-4-mini-reasoning,0.075,0.3,0,0,0,131072,4096,text,2026-09-17,litellm,true
 azure,azure_ai/Phi-4-multimodal-instruct,0.08,0.32,0,0,0,131072,4096,text,2026-06-15,litellm,true
 azure,azure_ai/Phi-4-reasoning,0.125,0.5,0,0,0,32768,4096,text,2026-06-15,litellm,true
+azure,azure_ai/us/Microsoft-Decision-1.1,0.046,0,0,0,0,32768,0,text,2026-12-01,litellm,true
 azure,azure/ada,0.11,0,0,0,0,8191,0,embedding,2026-10-14,litellm,true
 azure,azure/apac/gpt-6.1-sol,2.4,12,0.12,3,0,922000,128000,text,2026-10-07,litellm,true
 azure,azure/apac/gpt-6.1-terra,1.2,6,0.06,1.5,0,922000,128000,text,2026-10-29,litellm,true
@@ -652,7 +664,7 @@ azure,azure/us/text-embedding-3-large,0.143,0,0,0,0,0,0,embedding,2026-09-17,lit
 azure,azure/us/text-embedding-3-small,0.022,0,0,0,0,0,0,embedding,2026-09-17,litellm,true
 azure,azure/us/text-embedding-ada-002,0.11,0,0,0,0,0,0,embedding,2026-09-17,litellm,true
 azure,computer-use-preview,3,12,0,0,0,8192,1024,text,2026-06-15,litellm,true
-baseten,baseten/decision-models/baseten-bison-latest,0.1,0,0,0,0,32768,0,text,2026-11-21,litellm,true
+baseten,baseten/decision-models/baseten-bison-latest,0.1,0,0,0,0,135168,0,text,2026-12-01,litellm,true
 baseten,baseten/decision-models/baseten-elephant-9b-latest,0.035,0,0,0,0,16384,0,text,2026-10-29,litellm,true
 baseten,baseten/decision-models/baseten-groundhog-latest,0.035,0,0,0,0,16384,0,text,2026-11-21,litellm,true
 baseten,baseten/decision-models/baseten-joey-2b-latest,0.01,0,0,0,0,16384,0,text,2026-10-30,litellm,true
@@ -1538,10 +1550,10 @@ bedrock,us-gov.nvidia.nemotron-nano-12b-v2,0.24,0.72,0,0,0,128000,8192,text,2026
 bedrock,us-gov.nvidia.nemotron-nano-3-30b,0.072,0.288,0,0,0,262144,8192,text,2026-09-09,litellm,true
 bedrock,us-gov.nvidia.nemotron-nano-9b-v2,0.072,0.276,0,0,0,128000,8192,text,2026-09-09,litellm,true
 bedrock,us-gov.nvidia.nemotron-super-3-120b,0.18,0.78,0,0,0,256000,32768,text,2026-09-09,litellm,true
-bedrock,us-gov.openai.gpt-5.4,3.3,19.8,0.33,0,0,922000,128000,text,2026-11-19,litellm,true
+bedrock,us-gov.openai.gpt-5.4,3.375,20.25,0.3375,0,0,922000,128000,text,2026-12-01,litellm,true
 bedrock,us-gov.openai.gpt-5.6-cyber,16.875,101.25,1.6875,21.09375,0,922000,128000,text,2026-11-25,litellm,true
-bedrock,us-gov.openai.gpt-5.6-luna,0.264,1.584,0.0264,0.33,0,922000,128000,text,2026-11-19,litellm,true
-bedrock,us-gov.openai.gpt-5.6-terra,2.64,15.84,0.264,3.3,0,922000,128000,text,2026-11-19,litellm,true
+bedrock,us-gov.openai.gpt-5.6-luna,0.27,1.62,0.027,0.3375,0,922000,128000,text,2026-12-01,litellm,true
+bedrock,us-gov.openai.gpt-5.6-terra,2.7,16.2,0.27,3.375,0,922000,128000,text,2026-12-01,litellm,true
 bedrock,us-gov.openai.gpt-oss-120b-1:0,0.18,0.72,0,0,0,128000,16384,text,2026-10-09,litellm,true
 bedrock,us-gov.openai.gpt-oss-20b-1:0,0.084,0.36,0,0,0,128000,16384,text,2026-10-09,litellm,true
 bedrock,us-gov.xai.grok-4.6,2.64,7.92,0.66,0,0,500000,500000,text,2026-09-09,litellm,true
@@ -2030,10 +2042,10 @@ bedrock_mantle,bedrock_mantle/us-gov-east-1/nvidia.nemotron-nano-12b-v2,0.24,0.7
 bedrock_mantle,bedrock_mantle/us-gov-east-1/nvidia.nemotron-nano-3-30b,0.072,0.288,0,0,0,262144,8192,text,2026-11-05,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-east-1/nvidia.nemotron-nano-9b-v2,0.072,0.276,0,0,0,128000,8192,text,2026-11-05,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-east-1/nvidia.nemotron-super-3-120b,0.18,0.78,0,0,0,256000,32768,text,2026-11-05,litellm,true
-bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-5.4,3.3,19.8,0.33,0,0,922000,128000,text,2026-10-28,litellm,true
+bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-5.4,3.375,20.25,0.3375,0,0,922000,128000,text,2026-12-01,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-5.6-cyber,16.875,101.25,1.6875,21.09375,0,922000,128000,text,2026-11-11,litellm,true
-bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna,0.264,1.584,0.0264,0.33,0,922000,128000,text,2026-11-19,litellm,true
-bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra,2.64,15.84,0.264,3.3,0,922000,128000,text,2026-11-19,litellm,true
+bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-5.6-luna,0.27,1.62,0.027,0.3375,0,922000,128000,text,2026-12-01,litellm,true
+bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-5.6-terra,2.7,16.2,0.27,3.375,0,922000,128000,text,2026-12-01,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-oss-120b,0.18,0.72,0,0,0,131072,16384,text,2026-10-09,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-east-1/openai.gpt-oss-20b,0.084,0.36,0,0,0,131072,16384,text,2026-10-09,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-east-1/xai.grok-4.6,2.64,7.92,0.66,0,0,500000,500000,text,2026-09-09,litellm,true
@@ -2052,9 +2064,9 @@ bedrock_mantle,bedrock_mantle/us-gov-west-1/nvidia.nemotron-nano-12b-v2,0.24,0.7
 bedrock_mantle,bedrock_mantle/us-gov-west-1/nvidia.nemotron-nano-3-30b,0.072,0.288,0,0,0,262144,8192,text,2026-11-05,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-west-1/nvidia.nemotron-nano-9b-v2,0.072,0.276,0,0,0,128000,8192,text,2026-11-05,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-west-1/nvidia.nemotron-super-3-120b,0.18,0.78,0,0,0,256000,32768,text,2026-11-05,litellm,true
-bedrock_mantle,bedrock_mantle/us-gov-west-1/openai.gpt-5.4,3.3,19.8,0.33,0,0,922000,128000,text,2026-11-05,litellm,true
-bedrock_mantle,bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna,0.264,1.584,0.0264,0.33,0,922000,128000,text,2026-11-05,litellm,true
-bedrock_mantle,bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra,2.64,15.84,0.264,3.3,0,922000,128000,text,2026-11-05,litellm,true
+bedrock_mantle,bedrock_mantle/us-gov-west-1/openai.gpt-5.4,3.375,20.25,0.3375,0,0,922000,128000,text,2026-12-01,litellm,true
+bedrock_mantle,bedrock_mantle/us-gov-west-1/openai.gpt-5.6-luna,0.27,1.62,0.027,0.3375,0,922000,128000,text,2026-12-01,litellm,true
+bedrock_mantle,bedrock_mantle/us-gov-west-1/openai.gpt-5.6-terra,2.7,16.2,0.27,3.375,0,922000,128000,text,2026-12-01,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-west-1/openai.gpt-oss-120b,0.18,0.72,0,0,0,131072,16384,text,2026-10-09,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-west-1/openai.gpt-oss-20b,0.084,0.36,0,0,0,131072,16384,text,2026-10-09,litellm,true
 bedrock_mantle,bedrock_mantle/us-gov-west-1/xai.grok-4.3,1.5,3,0.24,0,0,1048576,16384,text,2026-09-18,litellm,true
@@ -2097,7 +2109,7 @@ clf_ai_gateway,clf_ai_gateway/qwen3.8-27b,0.18,1.28,0.02,0,0,262144,131072,text,
 cloudflare,cloudflare/@cf/aisingapore/gemma-sea-lion-v4-27b-it,0.351,0.555,0,0,0,128000,128000,text,2026-06-24,litellm,true
 cloudflare,cloudflare/@cf/cloudflare/clairic,0.1,0,0,0,0,65536,0,text,2026-10-21,litellm,true
 cloudflare,cloudflare/@cf/cloudflare/clef,0.24,0,0,0,0,65536,0,text,2026-10-04,litellm,true
-cloudflare,cloudflare/@cf/cloudflare/clef-flash,0.09,0,0,0,0,65536,0,text,2026-10-04,litellm,true
+cloudflare,cloudflare/@cf/cloudflare/clef-flash,0.038,0,0,0,0,24576,0,text,2026-12-01,litellm,true
 cloudflare,cloudflare/@cf/cloudflare/clef-omni,0.15,0,0,0,0,64000,0,text,2026-10-13,litellm,true
 cloudflare,cloudflare/@cf/deepseek-ai/deepseek-r1-distill-qwen-32b,0.497,4.881,0,0,0,80000,80000,text,2026-06-24,litellm,true
 cloudflare,cloudflare/@cf/google/gemma-2b-it-lora,0,0,0,0,0,8192,8192,text,2026-06-24,litellm,true
@@ -2131,7 +2143,7 @@ cloudflare,cloudflare/@cf/zai-org/glm-5.2,1.4,4.4,0.26,0,0,262144,262144,text,20
 cloudflare,cloudflare/@hf/thebloke/codellama-7b-instruct-awq,1.923,1.923,0,0,0,4096,4096,text,2026-06-15,litellm,true
 cloudflare,cloudflare/clairic,0.1,0,0,0,0,65536,0,text,2026-10-21,litellm,true
 cloudflare,cloudflare/clef,0.24,0,0,0,0,65536,0,text,2026-10-04,litellm,true
-cloudflare,cloudflare/clef-flash,0.09,0,0,0,0,65536,0,text,2026-10-04,litellm,true
+cloudflare,cloudflare/clef-flash,0.038,0,0,0,0,24576,0,text,2026-12-01,litellm,true
 cloudflare,cloudflare/clef-omni,0.15,0,0,0,0,64000,0,text,2026-10-13,litellm,true
 codestral,codestral/codestral-2405,0,0,0,0,0,32000,8191,text,2026-06-15,litellm,true
 codestral,codestral/codestral-latest,0,0,0,0,0,32000,8191,text,2026-06-15,litellm,true
@@ -2685,6 +2697,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/models/gpt-oss-safeguard-20b,0.5,0.
 fireworks_ai,fireworks_ai/accounts/fireworks/models/hermes-2-pro-mistral-7b,0.2,0.2,0,0,0,32768,32768,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/hy4-flash,0.07,0.281,0.003,0,0,524288,0,text,2026-11-25,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/inkling,1,4.05,0.17,0,0,1048576,1048576,text,2026-10-27,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/models/inkling-2-mini,0.15,0.5,0.015,0,0,1040000,0,text,2026-12-01,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/inkling-2-small,0.3,1,0.03,0,0,1048576,0,text,2026-11-26,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/internvl3-38b,0.9,0.9,0,0,0,16384,16384,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/internvl3-78b,0.9,0.9,0,0,0,16384,16384,text,2026-06-15,litellm,true
@@ -2992,7 +3005,7 @@ github_copilot,github_copilot/claude-sonnet-5.5,2,10,0.1,2.5,0,200000,128000,tex
 github_copilot,github_copilot/gemini-3.7-flash,0.75,3.75,0.075,0,0,200000,64000,text,2026-10-18,litellm,true
 github_copilot,github_copilot/gemini-3.8-flash,0.75,3.75,0.075,0,0,200000,65536,text,2026-10-18,litellm,true
 github_copilot,github_copilot/gemini-4-argon,2,10,0.1,0,0,200000,65536,text,2026-10-14,litellm,true
-github_copilot,github_copilot/gemini-4-carbon,2,10,0.1,0,0,200000,65536,text,2026-11-11,litellm,true
+github_copilot,github_copilot/gemini-4-carbon,4,20,0.2,0,0,200000,65536,text,2026-12-01,litellm,true
 github_copilot,github_copilot/gemini-4-hydrogen,1.5,7.5,0.075,0,0,200000,65536,text,2026-11-14,litellm,true
 github_copilot,github_copilot/gemini-4-neon,3,15,0.15,0,0,200000,65536,text,2026-11-19,litellm,true
 github_copilot,github_copilot/gpt-5-mini,0.25,2,0.025,0,0,128000,64000,text,2026-09-30,litellm,true
@@ -3240,8 +3253,8 @@ google,gemini/gemini-3.8-flash-lite-tts,0.5,6,0,0,0,8192,16384,audio,2026-11-14,
 google,gemini/gemini-3.8-flash-tts,0.5,9,0,0,0,8192,16384,audio,2026-11-14,litellm,true
 google,gemini/gemini-3.8-live,0.75,4.5,0,0,0,131072,65536,text,2026-09-17,litellm,true
 google,gemini/gemini-3.8-live-extended-thinking,0.75,4.5,0,0,0,131072,65536,text,2026-09-17,litellm,true
-google,gemini/gemini-4-argon,2,10,0.1,0,10,1048576,1048576,text,2026-10-16,litellm,true
-google,gemini/gemini-4-carbon,2,10,0.1,0,10,1048576,1048576,text,2026-11-11,litellm,true
+google,gemini/gemini-4-argon,4,20,0.2,0,20,1048576,1048576,text,2026-12-01,litellm,true
+google,gemini/gemini-4-carbon,4,20,0.2,0,20,1048576,1048576,text,2026-12-01,litellm,true
 google,gemini/gemini-4-hydrogen,1.5,7.5,0.075,0,7.5,1048576,1048576,text,2026-11-13,litellm,true
 google,gemini/gemini-4-neon,3,15,0.15,0,15,1048576,1048576,text,2026-11-19,litellm,true
 google,gemini/gemini-decision-1,0.1,0,0,0,0,262144,0,text,2026-11-12,litellm,true
@@ -3279,8 +3292,8 @@ google,gemini/nano-banana-pro-preview,2,12,0,0,0,131072,32768,image,2026-08-30,l
 google,vertex_ai/deep-research-preview-04-2026,2,12,0.2,0,0,0,0,text,2026-11-14,litellm,true
 google,vertex_ai/deep-research-pro-preview-12-2025,2,12,0.2,0,0,65536,32768,image,2026-09-15,litellm,true
 google,vertex_ai/deepseek-ai/deepseek-ocr-maas,0.3,1.2,0,0,0,0,0,text,2026-06-15,litellm,true
-google,vertex_ai/gemini-2.0-flash,0.15,0.6,0,0,0,0,0,text,2026-09-23,litellm,true
-google,vertex_ai/gemini-2.0-flash-lite,0.075,0.3,0,0,0,0,0,text,2026-09-23,litellm,true
+google,vertex_ai/gemini-2.0-flash,0.15,0.6,0.0375,0,0,0,0,text,2026-12-01,litellm,true
+google,vertex_ai/gemini-2.0-flash-lite,0.075,0.3,0.01875,0,0,0,0,text,2026-12-01,litellm,true
 google,vertex_ai/gemini-2.5-flash-image,0.3,2.5,0,0,2.5,32768,32768,image,2026-09-25,litellm,true
 google,vertex_ai/gemini-2.5-flash-native-audio,0.5,2,0,0,0,0,0,text,2026-09-15,litellm,true
 google,vertex_ai/gemini-2.5-flash-preview-tts,0.5,10,0,0,0,0,0,audio,2026-09-15,litellm,true
@@ -3313,9 +3326,9 @@ google,vertex_ai/gemini-3.8-flash-cyber,1.5,7.5,0.15,0,7.5,1048576,65536,text,20
 google,vertex_ai/gemini-3.8-flash-lite-tts,0.5,6,0,0,0,8192,16384,audio,2026-10-01,litellm,true
 google,vertex_ai/gemini-3.8-flash-tts,0.5,9,0,0,0,8192,16384,audio,2026-10-01,litellm,true
 google,vertex_ai/gemini-3.8-live,0.75,4.5,0,0,0,131072,65536,text,2026-09-25,litellm,true
-google,vertex_ai/gemini-4-argon,2,10,0.1,0,10,1048576,1048576,text,2026-10-14,litellm,true
+google,vertex_ai/gemini-4-argon,4,20,0.2,0,20,1048576,1048576,text,2026-12-01,litellm,true
 google,vertex_ai/gemini-4-argon-cyber-permissive,4,20,0.2,0,20,1048576,1048576,text,2026-10-14,litellm,true
-google,vertex_ai/gemini-4-carbon,2,10,0.1,0,10,1048576,1048576,text,2026-11-11,litellm,true
+google,vertex_ai/gemini-4-carbon,4,20,0.2,0,20,1048576,1048576,text,2026-12-01,litellm,true
 google,vertex_ai/gemini-4-carbon-cyber-permissive,4,20,0.2,0,20,1048576,1048576,text,2026-11-11,litellm,true
 google,vertex_ai/gemini-4-hydrogen,1.5,7.5,0.075,0,7.5,1048576,1048576,text,2026-11-13,litellm,true
 google,vertex_ai/gemini-4-neon,3,15,0.15,0,15,1048576,1048576,text,2026-11-19,litellm,true
@@ -3741,6 +3754,7 @@ nebius,nebius/deepseek-ai/DeepSeek-V4-Pro,1.75,3.5,0.14,0,0,1048576,1048576,text
 nebius,nebius/deepseek-ai/DeepSeek-V4-Pro-0813,1.32,3.96,0.04,0,0,1048576,0,text,2026-11-04,litellm,true
 nebius,nebius/deepseek-ai/DeepSeek-V4.1-Flash,0.3,1.2,0.01,0,0,1048576,384000,text,2026-11-04,litellm,true
 nebius,nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017,0.3,1.2,0.006,0,0,1048576,0,text,2026-11-04,litellm,true
+nebius,nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast,0.6,2.4,0.012,0,0,1048576,0,text,2026-12-01,litellm,true
 nebius,nebius/google/gemma-3-27b-it,0.1,0.3,0.04,0,0,110000,110000,text,2026-11-04,litellm,true
 nebius,nebius/intfloat/e5-mistral-7b-instruct,0.01,0,0,0,0,32768,0,embedding,2026-06-15,litellm,true
 nebius,nebius/meta-llama/Llama-3.3-70B-Instruct,0.13,0.4,0,0,0,131072,131072,text,2026-09-06,litellm,true
@@ -4222,7 +4236,7 @@ opencode_go,opencode_go/beam-free,0,0,0,0,0,1048576,131072,text,2026-10-25,litel
 opencode_go,opencode_go/claude-haiku-5-5,0.1,0.5,0.01,0.125,0,1000000,128000,text,2026-10-25,litellm,true
 opencode_go,opencode_go/deepseek-v4-pro,1.32,3.96,0.044,0,0,1000000,384000,text,2026-10-25,litellm,true
 opencode_go,opencode_go/deepseek-v4.1-flash,0.3,1.2,0.006,0,0,1000000,384000,text,2026-10-25,litellm,true
-opencode_go,opencode_go/gemini-4-argon,2,10,0.1,0,0,1048576,65536,text,2026-10-25,litellm,true
+opencode_go,opencode_go/gemini-4-argon,4,20,0.2,0,0,1048576,65536,text,2026-12-01,litellm,true
 opencode_go,opencode_go/glm-5.2,1.4,4.4,0.26,0,0,1000000,131072,text,2026-10-25,litellm,true
 opencode_go,opencode_go/glm-5.3,1.4,4.4,0.26,0,0,1000000,131072,text,2026-10-25,litellm,true
 opencode_go,opencode_go/glm-5.3-flash,0.15,0.5,0.03,0,0,1000000,131072,text,2026-10-25,litellm,true
@@ -4830,6 +4844,7 @@ perplexity,perplexity/google/gemini-3.8-flash,0.75,3.75,0.075,0,0,0,0,text,2026-
 perplexity,perplexity/google/gemini-4-argon,2,10,0.1,0,0,0,0,text,2026-11-04,litellm,true
 perplexity,perplexity/google/gemini-4-carbon,2,10,0.1,0,0,0,0,text,2026-11-13,litellm,true
 perplexity,perplexity/google/gemini-4-hydrogen,1.5,7.5,0.075,0,0,0,0,text,2026-11-14,litellm,true
+perplexity,perplexity/google/gemini-4-neon,3,15,0.15,0,0,0,0,text,2026-12-01,litellm,true
 perplexity,perplexity/llama-2-70b-chat,0.7,2.8,0,0,0,4096,4096,text,2026-06-15,litellm,true
 perplexity,perplexity/llama-3.1-70b-instruct,1,1,0,0,0,131072,131072,text,2026-06-15,litellm,true
 perplexity,perplexity/llama-3.1-8b-instruct,0.2,0.2,0,0,0,131072,131072,text,2026-06-15,litellm,true
@@ -4872,12 +4887,12 @@ perplexity,perplexity/pplx-7b-chat,0.07,0.28,0,0,0,8192,8192,text,2026-06-15,lit
 perplexity,perplexity/pplx-7b-online,0,0.28,0,0,0,4096,4096,text,2026-06-15,litellm,true
 perplexity,perplexity/pplx-decider-flash-latest,0.01,0,0,0,0,262144,0,text,2026-10-18,litellm,true
 perplexity,perplexity/pplx-decider-flash-v1.2,0.01,0,0,0,0,262144,0,text,2026-10-18,litellm,true
-perplexity,perplexity/pplx-decider-flash-v1.3,0.01,0,0,0,0,0,0,text,2026-11-19,litellm,true
+perplexity,perplexity/pplx-decider-flash-v1.3,0.01,0,0,0,0,262144,0,text,2026-12-01,litellm,true
 perplexity,perplexity/pplx-decider-latest,0.02,0,0,0,0,262144,0,text,2026-10-18,litellm,true
 perplexity,perplexity/pplx-decider-v1-27b,0.02,0,0,0,0,262144,0,text,2026-10-13,litellm,true
 perplexity,perplexity/pplx-decider-v1.1-27b,0.02,0,0,0,0,262144,0,text,2026-10-13,litellm,true
 perplexity,perplexity/pplx-decider-v1.2,0.02,0,0,0,0,262144,0,text,2026-10-18,litellm,true
-perplexity,perplexity/pplx-decider-v1.3,0.02,0,0,0,0,0,0,text,2026-11-19,litellm,true
+perplexity,perplexity/pplx-decider-v1.3,0.02,0,0,0,0,262144,0,text,2026-12-01,litellm,true
 perplexity,perplexity/pplx-embed-context-v1-0.6b,0.008,0,0,0,0,32768,0,embedding,2026-08-21,litellm,true
 perplexity,perplexity/pplx-embed-context-v1-4b,0.05,0,0,0,0,32768,0,embedding,2026-08-21,litellm,true
 perplexity,perplexity/pplx-embed-v1-0.6b,0.004,0,0,0,0,32768,0,embedding,2026-06-15,litellm,true
@@ -5045,7 +5060,7 @@ replicate,replicate/google/gemini-3.1-pro,2,12,0,0,0,0,0,text,2026-11-11,litellm
 replicate,replicate/google/gemini-3.5-flash,1.5,9,0,0,0,0,0,text,2026-11-11,litellm,true
 replicate,replicate/google/gemini-3.8-flash-lite-tts,0.5,6,0,0,0,0,0,audio,2026-11-11,litellm,true
 replicate,replicate/google/gemini-3.8-flash-tts,0.5,9,0,0,0,0,0,audio,2026-11-11,litellm,true
-replicate,replicate/google/gemini-4-carbon,2,10,0,0,10,1048576,65535,text,2026-11-11,litellm,true
+replicate,replicate/google/gemini-4-carbon,4,20,0,0,20,1048576,65535,text,2026-12-01,litellm,true
 replicate,replicate/ibm-granite/granite-20b-code-instruct-8k,0.1,0.5,0,0,0,0,0,text,2026-11-11,litellm,true
 replicate,replicate/ibm-granite/granite-3.0-2b-instruct,0.03,0.25,0,0,0,0,0,text,2026-11-11,litellm,true
 replicate,replicate/ibm-granite/granite-3.0-8b-instruct,0.05,0.25,0,0,0,0,0,text,2026-11-11,litellm,true
