@@ -3334,7 +3334,7 @@ google,vertex_ai/gemini-3.1-pro-preview-customtools,2,12,0.2,0,0,1048576,65536,t
 google,vertex_ai/gemini-3.5-flash,1.5,9,0.15,0,9,1048576,65536,text,2026-11-12,litellm,true
 google,vertex_ai/gemini-3.5-flash-lite,0.3,2.5,0.03,0,2.5,1048576,65536,text,2026-07-22,litellm,true
 google,vertex_ai/gemini-3.5-live-translate-preview,3.5,21,0,0,0,0,0,text,2026-09-10,litellm,true
-google,vertex_ai/gemini-3.5-transcribe,0,12,0,0,0,0,0,audio,2026-09-15,litellm,true
+google,vertex_ai/gemini-3.5-transcribe,2,12,0,0,0,0,0,audio,2026-12-05,litellm,true
 google,vertex_ai/gemini-3.5-transcribe-live,0,21,0,0,0,0,0,audio,2026-09-15,litellm,true
 google,vertex_ai/gemini-3.5-transcribe-live-preview,3.5,21,0,0,0,0,0,audio,2026-08-30,litellm,true
 google,vertex_ai/gemini-3.5-transcribe-preview,2,12,0,0,0,0,0,audio,2026-09-10,litellm,true
@@ -3402,8 +3402,8 @@ groq,groq/meta-llama/llama-prompt-guard-2-22m,0.03,0.03,0,0,0,512,512,text,2026-
 groq,groq/meta-llama/llama-prompt-guard-2-86m,0.04,0.04,0,0,0,512,512,text,2026-08-14,litellm,true
 groq,groq/moonshotai/kimi-k2-instruct-0905,1,3,0.5,0,0,262144,16384,text,2026-06-15,litellm,true
 groq,groq/openai/gpt-oss-120b,0.33,0.71,0.165,0,0,131072,65536,text,2026-12-03,litellm,true
-groq,groq/openai/gpt-oss-20b,0.075,0.3,0.0375,0,0,131072,65536,text,2026-08-14,litellm,true
-groq,groq/openai/gpt-oss-safeguard-20b,0.075,0.3,0.0375,0,0,131072,65536,text,2026-11-17,litellm,true
+groq,groq/openai/gpt-oss-20b,0.17,0.36,0.09,0,0,131072,65536,text,2026-12-05,litellm,true
+groq,groq/openai/gpt-oss-safeguard-20b,0.17,0.36,0.09,0,0,131072,65536,text,2026-12-05,litellm,true
 groq,groq/qwen/qwen3-32b,0.29,0.59,0,0,0,131000,131000,text,2026-06-15,litellm,true
 groq,groq/qwen/qwen3.6-27b,0.6,3,0,0,0,131072,16384,text,2026-08-14,litellm,true
 groq,groq/qwen/qwen3.8-27b,0.8,4,0,0,0,131072,16384,text,2026-09-30,litellm,true
