@@ -2344,6 +2344,7 @@ databricks,databricks/databricks-qwen3-embedding-0-6b,0.02002,0,0.02002,0.02002,
 databricks,databricks/databricks-qwen3-next-80b-a3b-instruct,0.15001,1.20001,0.15001,0.15001,0,0,0,text,2026-09-06,litellm,true
 databricks,databricks/databricks-qwen35-122b-a10b,0.22001,2.20003,0.22001,0.22001,0,262144,25000,text,2026-09-06,litellm,true
 databricks,databricks/databricks-typesafeai-jev-1-14-0,0.042,0,0.042,0.042,0,0,0,text,2026-10-29,litellm,true
+databricks,databricks/system.ai.amazon-ergo-1-0,0,0,0,0,0,868928,131072,text,2026-12-08,litellm,true
 databricks,databricks/system.ai.claude-fable-5-2,8.00002,40.00003,0.19999,9.99999,0,1000000,128000,text,2026-11-12,litellm,true
 databricks,databricks/system.ai.gemini-4-carbon,5.00003,25.00001,0.24997,5.00003,0,1048576,1048576,text,2026-12-02,litellm,true
 databricks,databricks/system.ai.gemini-4-hydrogen,1.87502,9.37503,0.09373,1.87502,0,1048576,65536,text,2026-12-03,litellm,true

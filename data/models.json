@@ -5,8 +5,8 @@
     "attribution": "Champlin Enterprises, https://mytokentracker.io",
     "unit": "USD per 1,000,000 tokens",
     "source": "https://mytokentracker.io/models",
-    "generated_at": "2026-12-07T07:25:22+00:00",
-    "count": 5923,
+    "generated_at": "2026-12-08T07:21:39+00:00",
+    "count": 5924,
     "rows": [
         {
             "provider": "abliteration",
@@ -35180,6 +35180,21 @@
             "max_output": 0,
             "modality": "text",
             "effective_date": "2026-10-29",
+            "source": "litellm",
+            "is_active": true
+        },
+        {
+            "provider": "databricks",
+            "model": "databricks/system.ai.amazon-ergo-1-0",
+            "input_per_mtok": 0,
+            "output_per_mtok": 0,
+            "cache_read_per_mtok": 0,
+            "cache_write_per_mtok": 0,
+            "reasoning_per_mtok": 0,
+            "context_window": 868928,
+            "max_output": 131072,
+            "modality": "text",
+            "effective_date": "2026-12-08",
             "source": "litellm",
             "is_active": true
         },
