@@ -2343,7 +2343,7 @@ databricks,databricks/databricks-inkling,1.00002,4.04999,0.17003,1.00002,0,10000
 databricks,databricks/databricks-kimi-k2-7,0.94997,4.00001,0.18998,0.94997,0,262144,262144,text,2026-10-29,litellm,true
 databricks,databricks/databricks-kimi-k3,2.99999,15.00002,0.30002,2.99999,0,1000000,1048576,text,2026-08-28,litellm,true
 databricks,databricks/databricks-kimi-k3-1-pro,1.99997,9.99999,0.19999,1.99997,0,1048576,1048576,text,2026-11-06,litellm,true
-databricks,databricks/databricks-kimi-k3-1-pro-fast,1.99997,9.99999,0.19999,1.99997,0,1048576,1048576,text,2026-11-28,litellm,true
+databricks,databricks/databricks-kimi-k3-1-pro-fast,3.99994,19.99998,0.39998,3.99994,0,1048576,1048576,text,2026-12-11,litellm,true
 databricks,databricks/databricks-llama-2-70b-chat,0.50001,1.50003,0.50001,0.50001,0,4096,4096,text,2026-08-26,litellm,true
 databricks,databricks/databricks-llama-4-maverick,0.50001,1.50003,0.50001,0.50001,0,128000,128000,text,2026-08-26,litellm,true
 databricks,databricks/databricks-meta-llama-3-1-405b-instruct,5.00003,15.00002,5.00003,5.00003,0,128000,128000,text,2026-08-26,litellm,true
@@ -3331,6 +3331,8 @@ google,gemini/gemini-robotics-er-1.5-preview,0.3,2.5,0,0,2.5,1048576,65535,text,
 google,gemini/gemini-robotics-er-1.6-preview,1,5,0,0,5,131072,65536,text,2026-08-05,litellm,true
 google,gemini/gemini-robotics-er-2-preview,1,5,0.1,0,5,131072,65536,text,2026-09-30,litellm,true
 google,gemini/gemini-robotics-er-2-streaming-preview,1,5,0,0,0,131072,65536,text,2026-09-30,litellm,true
+google,gemini/gemini-transcribe-1,1.25,7.5,0,0,0,1048576,262144,audio,2026-12-11,litellm,true
+google,gemini/gemini-transcribe-live-1,2.5,15,0,0,0,32768,8192,audio,2026-12-11,litellm,true
 google,gemini/gemma-3-27b-it,0,0,0,0,0,131072,8192,text,2026-06-15,litellm,true
 google,gemini/gemma-4-26b-a4b-it,0,0,0,0,0,262144,32768,text,2026-08-30,litellm,true
 google,gemini/gemma-4-31b-it,0,0,0,0,0,262144,32768,text,2026-08-30,litellm,true
@@ -5457,6 +5459,7 @@ together_ai,together_ai/deepseek-ai/DeepSeek-V4-Pro-0813,1.32,3.96,0.13,0,0,1048
 together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash,0.3,1.2,0.006,0,0,1000000,1048576,text,2026-12-02,litellm,true
 together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017,0.3,1.2,0.006,0,0,1000000,1048576,text,2026-12-02,litellm,true
 together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast,0.6,2.4,0.012,0,0,1000000,1048576,text,2026-12-02,litellm,true
+together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot,0.2,0.8,0.004,0,0,1048576,1048576,text,2026-12-11,litellm,true
 together_ai,together_ai/elorian-labs/glimpse-1.0,0.6,3,0.06,0,0,262144,262144,text,2026-11-10,litellm,true
 together_ai,together_ai/essentialai/rnj-1-instruct,0.15,0.15,0,0,0,0,0,text,2026-11-08,litellm,true
 together_ai,together_ai/google/gemma-2-27b-it,0.8,0.8,0,0,0,8192,8192,text,2026-10-27,litellm,true
