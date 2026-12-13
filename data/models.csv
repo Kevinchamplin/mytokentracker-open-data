@@ -5260,6 +5260,7 @@ replicate,replicate/snowflake/snowflake-arctic-instruct,20,20,0,0,0,0,0,text,202
 replicate,replicate/xai/grok-4,7.2,36,0,0,0,0,0,text,2026-06-15,litellm,true
 replicate,replicateopenai/gpt-oss-20b,0.09,0.36,0,0,0,0,0,text,2026-06-15,litellm,true
 resetdata,resetdata/deepseek/deepseek-v4-flash,0.07432,0.1486,0.01351,0,0,1048576,65536,text,2026-11-22,litellm,true
+resetdata,resetdata/deepseek/deepseek-v4.1-flash,0.1446,0.5784,0.002905,0,0,1048576,65536,text,2026-12-13,litellm,true
 resetdata,resetdata/google/gemma-4-26b-a4b-it,0.06054,0.3328,0,0,0,262144,8192,text,2026-11-22,litellm,true
 resetdata,resetdata/qwen/qwen3-coder-30b-a3b-instruct,0.07061,0.2723,0,0,0,262144,65536,text,2026-11-22,litellm,true
 resetdata,resetdata/qwen/qwen3.8-27b,0.2905,2.453,0,0,0,262144,32768,text,2026-11-22,litellm,true
