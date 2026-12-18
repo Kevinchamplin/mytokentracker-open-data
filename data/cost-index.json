@@ -7,8 +7,8 @@
     "basket_version": "v1",
     "blend_ratio": "3:1",
     "source": "https://mytokentracker.io/cost-index",
-    "generated_at": "2026-12-17T07:20:50+00:00",
-    "count": 358,
+    "generated_at": "2026-12-18T07:21:31+00:00",
+    "count": 360,
     "rows": [
         {
             "index_key": "budget",
@@ -2869,6 +2869,22 @@
         {
             "index_key": "frontier",
             "date": "2026-12-17",
+            "blended_per_mtok": 4.715625,
+            "input_per_mtok": 2.3625,
+            "output_per_mtok": 11.775,
+            "constituents": 4
+        },
+        {
+            "index_key": "budget",
+            "date": "2026-12-18",
+            "blended_per_mtok": 0.738,
+            "input_per_mtok": 0.376,
+            "output_per_mtok": 1.824,
+            "constituents": 5
+        },
+        {
+            "index_key": "frontier",
+            "date": "2026-12-18",
             "blended_per_mtok": 4.715625,
             "input_per_mtok": 2.3625,
             "output_per_mtok": 11.775,
