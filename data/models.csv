@@ -2321,7 +2321,8 @@ databricks,databricks/databricks-claude-sonnet-5-5,1.99997,9.99999,0.10003,2.499
 databricks,databricks/databricks-deepseek-v4-1-flash,0.30002,1.20001,0.03003,0.30002,0,1000000,384000,text,2026-10-29,litellm,true
 databricks,databricks/databricks-deepseek-v4-1-flash-1017,0.30002,1.20001,0.007,0.30002,0,1000000,384000,text,2026-10-29,litellm,true
 databricks,databricks/databricks-deepseek-v4-1-flash-1017-fast,0.59997,2.40002,0.014,0.59997,0,1048576,384000,text,2026-12-16,litellm,true
-databricks,databricks/databricks-deepseek-v4-1-flash-1214,0.3,1.2,0.006,0.3,0,1000000,384000,text,2026-12-16,litellm,true
+databricks,databricks/databricks-deepseek-v4-1-flash-1214,0.24997,1.00002,0.00497,0.24997,0,1000000,384000,text,2026-12-19,litellm,true
+databricks,databricks/databricks-deepseek-v4-1-flash-1214-fast,0.50001,1.99997,0.01001,0.50001,0,1048576,384000,text,2026-12-19,litellm,true
 databricks,databricks/databricks-deepseek-v4-flash-0731,0.14,0.28,0.028,0.14,0,1000000,393216,text,2026-09-02,litellm,true
 databricks,databricks/databricks-deepseek-v4-pro-0813,1.31999,3.95997,0.13202,1.31999,0,1000000,393216,text,2026-09-02,litellm,true
 databricks,databricks/databricks-gemini-2-5-flash,0.30002,2.49998,0.030002,0.30002,0,1048576,65535,text,2026-08-26,litellm,true
@@ -2405,7 +2406,7 @@ databricks,databricks/system.ai.gemini-4-hydrogen,1.87502,9.37503,0.09373,1.8750
 databricks,databricks/system.ai.gemini-4-neon,3.74997,18.74999,0.18753,3.74997,0,1048576,1048576,text,2026-12-02,litellm,true
 databricks,databricks/system.ai.gpt-6-2-astra,8.00002,40.00003,0.39998,9.99999,0,922000,128000,text,2026-11-19,litellm,true
 databricks,databricks/system.ai.gpt-6-2-sol,1.99997,9.99999,0.10003,2.49998,0,922000,128000,text,2026-11-19,litellm,true
-databricks,databricks/system.ai.gpt-6-3-astra,8,40,0.4,8,0,922000,128000,text,2026-12-16,litellm,true
+databricks,databricks/system.ai.gpt-6-3-astra,8.00002,40.00003,0.39998,9.99999,0,922000,128000,text,2026-12-19,litellm,true
 databricks,databricks/system.ai.kimi-k3,2.99999,15.00002,0.30002,2.99999,0,1000000,1048576,text,2026-12-03,litellm,true
 databricks,databricks/system.ai.typesafeai-jev-1-16-0,0.021,0,0.021,0.021,0,0,0,text,2026-12-18,litellm,true
 deepinfra,deepinfra/allenai/olmOCR-7B-0725-FP8,0.27,1.5,0,0,0,16384,16384,text,2026-06-15,litellm,true
@@ -2983,6 +2984,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-ul
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us,0.45,1.8,0.009,0,0,1048576,393216,text,2026-11-22,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1017-us-spot,0.225,0.9,0.0045,0,0,1048576,393216,text,2026-12-10,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex,0.075,0.3,0.0015,0,0,1048576,393216,text,2026-12-18,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot,0.0375,0.15,0.00075,0,0,1048576,393216,text,2026-12-19,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot,0.075,0.3,0.0015,0,0,1048576,393216,text,2026-12-16,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast,0.375,1.5,0.0075,0,0,1048576,393216,text,2026-12-16,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us,0.1875,0.75,0.00375,0,0,1048576,393216,text,2026-12-16,litellm,true
@@ -3116,6 +3118,7 @@ github_copilot,github_copilot/gemini-4-argon,4,20,0.2,0,0,983040,65536,text,2026
 github_copilot,github_copilot/gemini-4-carbon,4,20,0.2,0,0,200000,65536,text,2026-12-01,litellm,true
 github_copilot,github_copilot/gemini-4-hydrogen,1.5,7.5,0.075,0,0,200000,65536,text,2026-11-14,litellm,true
 github_copilot,github_copilot/gemini-4-neon,3,15,0.15,0,0,200000,65536,text,2026-11-19,litellm,true
+github_copilot,github_copilot/gemini-helium,1.5,7.5,0.075,0,0,200000,65536,text,2026-12-19,litellm,true
 github_copilot,github_copilot/gpt-5-mini,0.25,2,0.025,0,0,128000,64000,text,2026-09-30,litellm,true
 github_copilot,github_copilot/gpt-5.3-codex,1.75,14,0.175,0,0,128000,128000,text,2026-09-30,litellm,true
 github_copilot,github_copilot/gpt-5.4,2.5,15,0.25,0,0,272000,128000,text,2026-10-18,litellm,true
@@ -3367,6 +3370,7 @@ google,gemini/gemini-3.8-live,0.75,4.5,0,0,0,131072,65536,text,2026-09-17,litell
 google,gemini/gemini-3.8-live-extended-thinking,0.75,4.5,0,0,0,131072,65536,text,2026-09-17,litellm,true
 google,gemini/gemini-4-argon,4,20,0.2,0,20,1048576,1048576,text,2026-12-01,litellm,true
 google,gemini/gemini-4-carbon,4,20,0.2,0,20,1048576,1048576,text,2026-12-01,litellm,true
+google,gemini/gemini-4-helium-eap,1.5,7.5,0.075,0,7.5,1048576,1048576,text,2026-12-19,litellm,true
 google,gemini/gemini-4-hydrogen,1.5,7.5,0.075,0,7.5,1048576,1048576,text,2026-11-13,litellm,true
 google,gemini/gemini-4-live,0.75,4.5,0,0,0,131072,65536,text,2026-12-03,litellm,true
 google,gemini/gemini-4-neon,3,15,0.15,0,15,1048576,1048576,text,2026-11-19,litellm,true
@@ -3381,6 +3385,7 @@ google,gemini/gemini-flash-latest,0.75,3.75,0.075,0,3.75,1048576,65536,text,2026
 google,gemini/gemini-flash-lite-latest,0.3,2.5,0.03,0,2.5,1048576,65536,text,2026-09-17,litellm,true
 google,gemini/gemini-gemma-2-27b-it,0.35,1.05,0,0,0,8192,8192,text,2026-06-15,litellm,true
 google,gemini/gemini-gemma-2-9b-it,0.35,1.05,0,0,0,8192,8192,text,2026-06-15,litellm,true
+google,gemini/gemini-helium,1.5,7.5,0.075,0,7.5,1048576,1048576,text,2026-12-19,litellm,true
 google,gemini/gemini-live-1,0.75,4.5,0.0375,0,0,131072,65536,text,2026-12-17,litellm,true
 google,gemini/gemini-live-2.5-flash-preview-native-audio-09-2025,0.5,2,0,0,0,1048576,65535,text,2026-09-23,litellm,true
 google,gemini/gemini-live-duplex-1,1.5,7.5,0.075,0,0,0,0,text,2026-12-17,litellm,true
@@ -3456,6 +3461,7 @@ google,vertex_ai/gemini-4-neon-cyber-permissive,3,15,0.15,0,15,1048576,1048576,t
 google,vertex_ai/gemini-decision-2,0.1,0,0,0,0,262144,0,text,2026-12-16,litellm,true
 google,vertex_ai/gemini-embedding-2,0.2,0,0,0,0,8192,0,embedding,2026-06-15,litellm,true
 google,vertex_ai/gemini-embedding-2-preview,0.2,0,0,0,0,8192,0,embedding,2026-06-15,litellm,true
+google,vertex_ai/gemini-helium,1.5,7.5,0.075,0,7.5,1048576,1048576,text,2026-12-19,litellm,true
 google,vertex_ai/gemini-nano-banana-2.1,1.5,7.5,0.15,0,0,131072,32768,image,2026-10-07,litellm,true
 google,vertex_ai/gemini-nano-banana-3,1.5,7.5,0.15,0,0,131072,65536,image,2026-12-09,litellm,true
 google,vertex_ai/gemini-omni-1.1-flash,1.5,9,0,0,9,0,0,text,2026-09-25,litellm,true
@@ -5556,6 +5562,7 @@ together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017,0.3,1.2,0.006,0,0,1
 together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast,0.6,2.4,0.012,0,0,1000000,1048576,text,2026-12-02,litellm,true
 together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1017-spot,0.2,0.8,0.004,0,0,1048576,1048576,text,2026-12-11,litellm,true
 together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214,0.24,0.96,0.0048,0,0,1048576,1048576,text,2026-12-17,litellm,true
+together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-fast,0.48,1.92,0.0096,0,0,1048576,1048576,text,2026-12-19,litellm,true
 together_ai,together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot,0.06,0.24,0.0012,0,0,1048576,1048576,text,2026-12-17,litellm,true
 together_ai,together_ai/elorian-labs/glimpse-1.0,0.6,3,0.06,0,0,262144,262144,text,2026-11-10,litellm,true
 together_ai,together_ai/essentialai/rnj-1-instruct,0.15,0.15,0,0,0,0,0,text,2026-11-08,litellm,true
@@ -5950,6 +5957,7 @@ wandb,wandb/deepseek-ai/DeepSeek-V4-Pro,1.15,2.55,0.2,0,0,1049000,1048576,text,2
 wandb,wandb/deepseek-ai/DeepSeek-V4-Pro-0813,1.31,3.96,0.044,0,0,1049000,0,text,2026-09-18,litellm,true
 wandb,wandb/deepseek-ai/DeepSeek-V4.1-Flash,0.13,0.59,0.002,0,0,1049000,1048576,text,2026-12-04,litellm,true
 wandb,wandb/deepseek-ai/DeepSeek-V4.1-Flash-1017,0.3,1.2,0.006,0,0,1049000,1048576,text,2026-11-10,litellm,true
+wandb,wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214,0.15,0.6,0.003,0,0,1049000,1048576,text,2026-12-19,litellm,true
 wandb,wandb/google/gemma-4-26B-A4B-it,0.1,0.3,0.05,0,0,262000,262144,text,2026-10-27,litellm,true
 wandb,wandb/google/gemma-4-31B-it,0.1,0.34,0,0,0,262000,262144,text,2026-10-27,litellm,true
 wandb,wandb/ibm-granite/granite-4.1-8b,0.05,0.1,0,0,0,131000,131072,text,2026-10-27,litellm,true
@@ -5980,6 +5988,7 @@ wandb,wandb/Qwen/Qwen3.5-35B-A3B,0.25,1.25,0,0,0,262000,262144,text,2026-10-27,l
 wandb,wandb/Qwen/Qwen3.6-27B,0.6,3.6,0.12,0,0,262000,262144,text,2026-10-27,litellm,true
 wandb,wandb/Qwen/Qwen3.6-35B-A3B,0.1,0.89,0.035,0,0,262000,262144,text,2026-11-07,litellm,true
 wandb,wandb/Qwen/Qwen3.8-27B,0.4,3,0.15,0,0,262000,262144,text,2026-10-27,litellm,true
+wandb,wandb/Qwen/Qwen4-35B-A3B,0.06,0.36,0.003,0,0,1048576,1048576,text,2026-12-19,litellm,true
 wandb,wandb/reflection/Beam-1.0-501B-A23B,0.3,1,0.04,0,0,1049000,0,text,2026-11-07,litellm,true
 wandb,wandb/zai-org/GLM-4.5,55000,200000,0,0,0,131072,131072,text,2026-06-15,litellm,true
 wandb,wandb/zai-org/GLM-5.2,0.62,2.42,0.14,0,0,262000,262144,text,2026-11-07,litellm,true
