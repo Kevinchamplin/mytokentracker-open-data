@@ -5,8 +5,8 @@
     "attribution": "Champlin Enterprises, https://mytokentracker.io",
     "unit": "USD per 1,000,000 tokens",
     "source": "https://mytokentracker.io/models",
-    "generated_at": "2026-12-19T07:20:51+00:00",
-    "count": 6132,
+    "generated_at": "2026-12-20T07:20:16+00:00",
+    "count": 6135,
     "rows": [
         {
             "provider": "abliteration",
@@ -31989,6 +31989,36 @@
             "is_active": true
         },
         {
+            "provider": "bivia",
+            "model": "bivia/bivia",
+            "input_per_mtok": 0.042,
+            "output_per_mtok": 0,
+            "cache_read_per_mtok": 0,
+            "cache_write_per_mtok": 0,
+            "reasoning_per_mtok": 0,
+            "context_window": 0,
+            "max_output": 0,
+            "modality": "text",
+            "effective_date": "2026-12-20",
+            "source": "litellm",
+            "is_active": true
+        },
+        {
+            "provider": "bivia",
+            "model": "bivia/dec-1",
+            "input_per_mtok": 0.042,
+            "output_per_mtok": 0,
+            "cache_read_per_mtok": 0,
+            "cache_write_per_mtok": 0,
+            "reasoning_per_mtok": 0,
+            "context_window": 0,
+            "max_output": 0,
+            "modality": "text",
+            "effective_date": "2026-12-20",
+            "source": "litellm",
+            "is_active": true
+        },
+        {
             "provider": "cerebras",
             "model": "cerebras/gemma-4-31b",
             "input_per_mtok": 0.99,
@@ -45020,6 +45050,21 @@
             "max_output": 1048576,
             "modality": "text",
             "effective_date": "2026-12-10",
+            "source": "litellm",
+            "is_active": true
+        },
+        {
+            "provider": "fireworks_ai",
+            "model": "fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast",
+            "input_per_mtok": 0.15,
+            "output_per_mtok": 0.5,
+            "cache_read_per_mtok": 0.03,
+            "cache_write_per_mtok": 0,
+            "reasoning_per_mtok": 0,
+            "context_window": 1048576,
+            "max_output": 1048576,
+            "modality": "text",
+            "effective_date": "2026-12-20",
             "source": "litellm",
             "is_active": true
         },

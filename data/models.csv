@@ -2131,6 +2131,8 @@ bespoke,bespoke/nimble-latest,0,0,0,0,0,8192,0,text,2026-10-03,litellm,true
 bigmodel,bigmodel/glm-5.3,1.142857,4,0.285714,0,0,1000000,128000,text,2026-10-30,litellm,true
 bigmodel,bigmodel/glm-5.3-flash,0.114286,0.4,0.032857,0,0,1000000,128000,text,2026-10-30,litellm,true
 bigmodel,bigmodel/glm-5.3-flashx,0.285714,1,0.081429,0,0,1000000,128000,text,2026-10-30,litellm,true
+bivia,bivia/bivia,0.042,0,0,0,0,0,0,text,2026-12-20,litellm,true
+bivia,bivia/dec-1,0.042,0,0,0,0,0,0,text,2026-12-20,litellm,true
 cerebras,cerebras/gemma-4-31b,0.99,1.49,0,0,0,131072,40960,text,2026-09-02,litellm,true
 cerebras,cerebras/gpt-oss-120b,0.35,0.75,0,0,0,131072,32768,text,2026-06-15,litellm,true
 cerebras,cerebras/llama-3.1-70b,0.6,0.6,0,0,0,128000,128000,text,2026-10-25,litellm,true
@@ -3000,6 +3002,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-fast,2.1,6.6,0.39,0
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex,0.075,0.25,0.015,0,0,1048576,1048576,text,2026-11-26,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-flex-spot,0.0375,0.125,0.0075,0,0,1048576,1048576,text,2026-12-10,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-spot,0.075,0.25,0.015,0,0,1048576,1048576,text,2026-12-10,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-ultrafast,0.15,0.5,0.03,0,0,1048576,1048576,text,2026-12-20,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us,0.225,0.75,0.045,0,0,1048576,1048576,text,2026-10-27,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flash-us-spot,0.1125,0.375,0.0225,0,0,1048576,1048576,text,2026-12-10,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/glm-5p3-flex,0.7,2.2,0.13,0,0,1048576,128000,text,2026-11-26,litellm,true
