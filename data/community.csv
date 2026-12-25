@@ -634,3 +634,7 @@ date,dimension,dimension_value,events,tokens,cost,contributors,success,quality_a
 2026-12-23,provider,anthropic,3,7419356,0.177121,3,0,,
 2026-12-23,total,all,4,9887906,1.902538,3,0,,
 2026-12-23,use_case,coding,4,9887906,1.902538,3,0,,
+2026-12-24,platform,claude_code,5,20592167,0.329588,4,0,,
+2026-12-24,provider,anthropic,5,20592167,0.329588,4,0,,
+2026-12-24,total,all,5,20592167,0.329588,4,0,,
+2026-12-24,use_case,coding,5,20592167,0.329588,4,0,,
