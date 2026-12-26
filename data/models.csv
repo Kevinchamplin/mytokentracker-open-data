@@ -1503,7 +1503,7 @@ bedrock,global.openai.gpt-6.2-astra,8,40,0.4,10,0,922000,128000,text,2026-11-18,
 bedrock,global.openai.gpt-6.2-cyber,40,200,2,50,0,922000,128000,text,2026-12-22,litellm,true
 bedrock,global.openai.gpt-6.2-sol,2,10,0.1,2.5,0,922000,128000,text,2026-11-18,litellm,true
 bedrock,global.openai.gpt-6.3-astra,8,40,0.4,10,0,920000,130000,text,2026-12-16,litellm,true
-bedrock,global.openai.gpt-daybreak-blue-5.6-sol,4,20,0.4,5,0,922000,128000,text,2026-11-17,litellm,true
+bedrock,global.openai.gpt-daybreak-blue-5.6-sol,5,30,0.5,6.25,0,922000,128000,text,2026-12-26,litellm,true
 bedrock,global.openai.gpt-daybreak-blue-6-luna,0.1,0.5,0.01,0.125,0,922000,128000,text,2026-12-02,litellm,true
 bedrock,global.openai.gpt-daybreak-blue-6-sol,2,10,0.2,2.5,0,922000,128000,text,2026-12-02,litellm,true
 bedrock,global.twelvelabs.pegasus-1-2-v1:0,0,7.5,0,0,0,0,0,text,2026-09-10,litellm,true
@@ -1689,7 +1689,7 @@ bedrock,us.openai.gpt-6.2-astra,8.8,44,0.44,11,0,922000,128000,text,2026-11-18,l
 bedrock,us.openai.gpt-6.2-cyber,44,220,2.2,55,0,922000,128000,text,2026-12-22,litellm,true
 bedrock,us.openai.gpt-6.2-sol,2.2,11,0.11,2.75,0,922000,128000,text,2026-11-18,litellm,true
 bedrock,us.openai.gpt-6.3-astra,8.8,44,0.44,11,0,920000,130000,text,2026-12-16,litellm,true
-bedrock,us.openai.gpt-daybreak-blue-5.6-sol,4.4,22,0.44,5.5,0,922000,128000,text,2026-11-17,litellm,true
+bedrock,us.openai.gpt-daybreak-blue-5.6-sol,5.5,33,0.55,6.875,0,922000,128000,text,2026-12-26,litellm,true
 bedrock,us.openai.gpt-daybreak-blue-6-luna,0.11,0.55,0.011,0.1375,0,922000,128000,text,2026-12-02,litellm,true
 bedrock,us.openai.gpt-daybreak-blue-6-sol,2.2,11,0.22,2.75,0,922000,128000,text,2026-12-02,litellm,true
 bedrock,us.twelvelabs.marengo-embed-2-7-v1:0,0,0,0,0,0,77,0,embedding,2026-09-09,litellm,true
@@ -2062,7 +2062,7 @@ bedrock_mantle,bedrock_mantle/openai.gpt-6.2-astra,8.8,44,0.44,11,0,922000,12800
 bedrock_mantle,bedrock_mantle/openai.gpt-6.2-cyber,44,220,2.2,55,0,922000,128000,text,2026-12-22,litellm,true
 bedrock_mantle,bedrock_mantle/openai.gpt-6.2-sol,2.2,11,0.11,2.75,0,922000,128000,text,2026-11-18,litellm,true
 bedrock_mantle,bedrock_mantle/openai.gpt-6.3-astra,8.8,44,0.44,11,0,920000,130000,text,2026-12-16,litellm,true
-bedrock_mantle,bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol,4.4,22,0.44,5.5,0,922000,128000,text,2026-11-11,litellm,true
+bedrock_mantle,bedrock_mantle/openai.gpt-daybreak-blue-5.6-sol,5.5,33,0.55,6.875,0,922000,128000,text,2026-12-26,litellm,true
 bedrock_mantle,bedrock_mantle/openai.gpt-daybreak-blue-6-luna,0.11,0.55,0.011,0.1375,0,922000,128000,text,2026-12-02,litellm,true
 bedrock_mantle,bedrock_mantle/openai.gpt-daybreak-blue-6-sol,2.2,11,0.22,2.75,0,922000,128000,text,2026-12-02,litellm,true
 bedrock_mantle,bedrock_mantle/openai.gpt-oss-120b,0.15,0.6,0,0,0,131072,16384,text,2026-10-09,litellm,true
@@ -2862,6 +2862,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/models/gpt-oss-safeguard-120b,1.2,1
 fireworks_ai,fireworks_ai/accounts/fireworks/models/gpt-oss-safeguard-20b,0.5,0.5,0,0,0,131072,131072,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/hermes-2-pro-mistral-7b,0.2,0.2,0,0,0,32768,32768,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/hy4-flash,0.07,0.281,0.003,0,0,524288,0,text,2026-11-25,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/models/hy4p1-flash,0.07,0.281,0.003,0,0,524288,0,text,2026-12-26,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/inkling,1,4.05,0.17,0,0,1048576,1048576,text,2026-10-27,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/inkling-2-mini,0.15,0.5,0.015,0,0,1048576,0,text,2026-12-02,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/inkling-2-small,0.3,1,0.03,0,0,1048576,0,text,2026-11-26,litellm,true
@@ -3614,6 +3615,7 @@ hostinger_router,hostinger_router/text-embedding-3-large,0.1716,0,0,0,0,8191,0,e
 hostinger_router,hostinger_router/text-embedding-3-small,0.03,0,0,0,0,8191,0,embedding,2026-11-01,litellm,true
 huawei_maas,huawei_maas/deepseek-v4.1-flash,0.3,1.2,0.03,0,0,1000000,384000,text,2026-11-25,litellm,true
 huawei_maas,huawei_maas/deepseek-v4.1-flash-1017,0.3,1.2,0.006,0,0,1000000,384000,text,2026-11-25,litellm,true
+huawei_maas,huawei_maas/deepseek-v4.1-flash-1214,0.3,1.2,0.006,0,0,1000000,384000,text,2026-12-26,litellm,true
 huawei_maas,huawei_maas/glm-5.2,1.4,4.4,0.26,0,0,1000000,128000,text,2026-11-25,litellm,true
 huawei_maas,huawei_maas/glm-5.3,1.4,4.4,0.26,0,0,1000000,128000,text,2026-11-25,litellm,true
 hyperbolic,hyperbolic/deepseek-ai/DeepSeek-R1,0.4,0.4,0,0,0,32768,32768,text,2026-06-15,litellm,true
@@ -5704,6 +5706,13 @@ snowflake,snowflake/openai-gpt-5-nano,0.06,0.44,0.01,0,0,5000000,16384,text,2026
 snowflake,snowflake/snowflake-arctic-embed-l-v2.0,0.07,0,0,0,0,8192,0,embedding,2026-06-15,litellm,true
 snowflake,snowflake/snowflake-arctic-embed-m-v2.0,0.07,0,0,0,0,8192,0,embedding,2026-06-15,litellm,true
 snowflake,snowflake/snowflake-llama-3.3-70b,0.72,0.72,0,0,0,128000,16384,text,2026-06-15,litellm,true
+soniox,soniox/stt-rt-preview,4,0,0,0,0,0,0,audio,2026-12-26,litellm,true
+soniox,soniox/stt-rt-preview-v2,4,0,0,0,0,0,0,audio,2026-12-26,litellm,true
+soniox,soniox/stt-rt-v3,4,0,0,0,0,0,0,audio,2026-12-26,litellm,true
+soniox,soniox/stt-rt-v3-preview,4,0,0,0,0,0,0,audio,2026-12-26,litellm,true
+soniox,soniox/stt-rt-v4,4,0,0,0,0,0,0,audio,2026-12-26,litellm,true
+soniox,soniox/stt-rt-v5,4,0,0,0,0,0,0,audio,2026-12-26,litellm,true
+soniox,soniox/stt-rt-v6,4,0,0,0,0,0,0,audio,2026-12-26,litellm,true
 strands_decider,strands_decider/strands-decider-2B-hobson-v19,0,0,0,0,0,0,0,text,2026-10-04,litellm,true
 streamlake,streamlake/deepseek-r1,0.571,2.286,0.229,0,0,98304,16000,text,2026-10-29,litellm,true
 streamlake,streamlake/DeepSeek-V3,0.286,1.143,0.114,0,0,56000,8000,text,2026-10-29,litellm,true
