@@ -2825,6 +2825,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/models/dobby-mini-unhinged-plus-lla
 fireworks_ai,fireworks_ai/accounts/fireworks/models/dobby-unhinged-llama-3-3-70b-new,0.9,0.9,0,0,0,131072,131072,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/dolphin-2-9-2-qwen2-72b,0.9,0.9,0,0,0,131072,131072,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/dolphin-2p6-mixtral-8x7b,0.5,0.5,0,0,0,32768,32768,text,2026-06-15,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/models/drex,0.035,0,0.007,0,0,262144,0,text,2026-12-31,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/ember-1,3,15,0.3,0,0,1048576,0,text,2026-09-24,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/ernie-4p5-21b-a3b-pt,0.1,0.1,0,0,0,131072,4096,text,2026-10-14,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/ernie-4p5-300b-a47b-pt,0.1,0.1,0,0,0,131072,4096,text,2026-10-14,litellm,true
@@ -2883,6 +2884,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/models/kimi-k2p6,0.95,4,0.16,0,0,26
 fireworks_ai,fireworks_ai/accounts/fireworks/models/kimi-k2p7-code,0.95,4,0.19,0,0,262144,32768,text,2026-07-31,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/kimi-k3,3,15,0.3,0,0,1048576,131072,text,2026-08-21,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/kimi-k3p1-pro,2,10,0.2,0,0,1048576,131072,text,2026-11-05,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/models/kimi-k3p2-flash,0.3,1.2,0.006,0,0,1048576,0,text,2026-12-31,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/llama-guard-2-8b,0.2,0.2,0,0,0,8192,8192,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/llama-guard-3-1b,0.1,0.1,0,0,0,131072,131072,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/llama-guard-3-8b,0.2,0.2,0,0,0,131072,131072,text,2026-06-15,litellm,true
@@ -2942,6 +2944,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/models/muse-glimmer-30b,0.35,1.5,0.
 fireworks_ai,fireworks_ai/accounts/fireworks/models/muse-spark-open,1.25,4.25,0.15,0,0,1048576,0,text,2026-10-16,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/mythomax-l2-13b,0.2,0.2,0,0,0,4096,4096,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/nemotron-3-ultra-nvfp4,0.6,2.4,0.12,0,0,262144,32768,text,2026-08-21,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/models/nemotron-3p5-super-vl,0.2,0.5,0.04,0,0,1048576,0,text,2026-12-31,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b,0.05,0.2,0.01,0,0,262144,32768,text,2026-08-21,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/nemotron-nano-v2-12b-vl,0.1,0.1,0,0,0,131072,4096,text,2026-10-14,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/nous-capybara-7b-v1p9,0.2,0.2,0,0,0,32768,32768,text,2026-06-15,litellm,true
@@ -3053,6 +3056,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/models/starcoder2-7b,0.2,0.2,0,0,0,
 fireworks_ai,fireworks_ai/accounts/fireworks/models/toppy-m-7b,0.2,0.2,0,0,0,32768,32768,text,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/ultramarine-1-flash,0.15,0.5,0.03,0,0,1048576,1048576,text,2026-12-22,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/ultramarine-1-flash-us,0.15,0.5,0.03,0,0,1048576,1048576,text,2026-11-05,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/models/ultramarine-1p5-flash,0.3,1,0.03,0,0,1048576,0,text,2026-12-31,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/whisper-v3,0,0,0,0,0,4096,4096,audio,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/whisper-v3-turbo,0,0,0,0,0,4096,4096,audio,2026-06-15,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/models/yi-34b,0.9,0.9,0,0,0,4096,4096,text,2026-06-15,litellm,true
@@ -3110,6 +3114,7 @@ fireworks_ai,fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-spot,1,5,0.1,
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-ultrafast,5,25,0.5,0,0,1048576,131072,text,2026-11-26,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us,2.5,12.5,0.25,0,0,1048576,131072,text,2026-11-22,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/kimi-k3p1-pro-us-spot,1.25,6.25,0.125,0,0,1048576,131072,text,2026-12-10,litellm,true
+fireworks_ai,fireworks_ai/accounts/fireworks/routers/kimi-k3p2-flash-us,0.375,1.5,0.0075,0,0,1048576,0,text,2026-12-31,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/kimi-latest,2,10,0.2,0,0,1048576,131072,text,2026-11-19,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/minimax-latest,0.3,1.2,0.06,0,0,512000,512000,text,2026-11-11,litellm,true
 fireworks_ai,fireworks_ai/accounts/fireworks/routers/minimax-m3p1-flash-spot,0.075,0.3,0.0075,0,0,1048576,1048576,text,2026-12-22,litellm,true
@@ -3362,6 +3367,7 @@ gmi,gmi/zai-org/GLM-5.1-FP8,1.4,4.4,0.26,0,0,202752,0,text,2026-11-05,litellm,tr
 gmi,gmi/zai-org/GLM-5.2-FP8,1.4,4.4,0.26,0,0,1048576,0,text,2026-11-05,litellm,true
 gmi,gmi/zai-org/GLM-5.3,0.7,2.2,0.13,0,0,1048576,0,text,2026-11-05,litellm,true
 gmi,gmi/zai-org/GLM-5.3-Flash,0.075,0.25,0.015,0,0,1048576,0,text,2026-11-05,litellm,true
+gnani,gnani/evon-v3.5,0.150555,0.591467,0.043016,0,0,63488,16384,text,2026-12-31,litellm,true
 google,deep-research-pro-preview-12-2025,2,12,0.2,0,0,65536,32768,image,2026-09-15,litellm,true
 google,gemini-2.0-flash,0.15,0.6,0.025,0,0,1048576,8192,text,2026-09-15,litellm,true
 google,gemini-2.0-flash-001,0.15,0.6,0.0375,0,0,1048576,8192,text,2026-06-15,litellm,true
@@ -4018,6 +4024,7 @@ nebius,nebius/deepseek-ai/DeepSeek-V4-Pro-0813,1.32,3.96,0.04,0,0,1048576,0,text
 nebius,nebius/deepseek-ai/DeepSeek-V4.1-Flash,0.3,1.2,0.01,0,0,1048576,384000,text,2026-11-04,litellm,true
 nebius,nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017,0.3,1.2,0.006,0,0,1048576,0,text,2026-11-04,litellm,true
 nebius,nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast,0.6,2.4,0.012,0,0,1048576,0,text,2026-12-01,litellm,true
+nebius,nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214,0.3,1.2,0.006,0,0,1048576,0,text,2026-12-31,litellm,true
 nebius,nebius/google/gemma-3-27b-it,0.1,0.3,0.04,0,0,110000,110000,text,2026-11-04,litellm,true
 nebius,nebius/intfloat/e5-mistral-7b-instruct,0.01,0,0,0,0,32768,0,embedding,2026-06-15,litellm,true
 nebius,nebius/meta-llama/Llama-3.3-70B-Instruct,0.13,0.4,0,0,0,131072,131072,text,2026-09-06,litellm,true
@@ -4241,6 +4248,7 @@ oathbreaker,oathbreaker/oathbreaker-glm-5.3-flash,0.4,1.2,0.05,0,0,1048576,32768
 oathbreaker,oathbreaker/oathbreaker-glm-5.4,3,4,0.3,0,0,1048576,32768,text,2026-12-25,litellm,true
 oathbreaker,oathbreaker/oathbreaker-hy4.1-flash,0.16,0.48,0.02,0,0,356882,32768,text,2026-12-30,litellm,true
 oathbreaker,oathbreaker/oathbreaker-kimi-k3.1-pro,4.5,7,0.45,0,0,524288,24576,text,2026-12-24,litellm,true
+oathbreaker,oathbreaker/oathbreaker-muse-glimmer-1.5,0.16,0.48,0.02,0,0,131072,20480,text,2026-12-31,litellm,true
 oathbreaker,oathbreaker/oathbreaker-qwen4-35b-a3b,0.16,0.48,0.02,0,0,524288,24576,text,2026-12-24,litellm,true
 oci,oci/cohere.command-a-03-2025,1.56,1.56,0,0,0,256000,4000,text,2026-06-15,litellm,true
 oci,oci/cohere.command-a-reasoning,1.56,1.56,0,0,0,256000,8192,text,2026-06-15,litellm,true
